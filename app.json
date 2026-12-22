@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Cuponera Pro Demo",
+    "slug": "cuponera-pro-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./icon.png",
+    "splash": {
+      "backgroundColor": "#1D4ED8",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.salvador.cuponerademo",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#1D4ED8"
+      },
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}
